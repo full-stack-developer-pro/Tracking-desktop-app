@@ -27,7 +27,8 @@
     "publish": {
       "provider": "github",
       "owner": "full-stack-developer-pro",
-      "repo": "Tracking-desktop-app"
+      "repo": "Tracking-desktop-app",
+      "releaseType": "release"
     },
     "protocols": [
       {
